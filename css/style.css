@@ -1,0 +1,72 @@
+@font-face {
+    font-family: pixelfont;
+    /* set name */
+    src: url("../fonts/banxel-demo.regular.ttf");
+    /* url of the font */
+}
+
+div {
+    text-align: center;
+}
+
+body {
+    background-color: #572902;
+    background-image: url("/img/css-gradient.png");
+}
+
+img {
+    margin-bottom: 90px;
+}
+
+pre {
+    color: white;
+    text-align: center;
+}
+
+header {
+    text-align: left;
+}
+
+button {
+    background-color: darkgray;
+    color: black;
+    text-align: center;
+    font-size: 40px;
+    margin: 4px 2px;
+    transition-duration: 0.4s;
+    cursor: pointer;
+    border-radius: 10px;
+    border: 2px solid darkgray;
+    padding: 16px 50px;
+
+}
+
+button:hover {
+    background-color: darkgoldenrod;
+    color: white;
+    border: 2px solid darkgoldenrod;
+    text-align: center;
+}
+
+/* a:hover {
+    background-color: darkred;
+    color: white;
+    border: 2px solid darkred;
+} */
+
+div div div a {
+    font-family: pixelfont;
+    color: black;
+    transition-duration: 0.4s;
+    cursor: pointer;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+p {
+    margin-top: 40px;
+    text-align: center;
+    color: white;
+    font-size: 15px;
+    font-family: pixelfont;
+}

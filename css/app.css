@@ -1,0 +1,94 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+    /* tira as barras de scroll */
+}
+
+body {
+    background-color: #572902;
+    background-image: url(../img/css-gradient.png);
+    background-size: cover;
+    font-family: sans-serif;
+    display: flex;
+    align-items: center;
+}
+
+.caixas {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    padding: 20px;
+}
+
+
+.caixaesq,
+.caixadrt {
+    flex: 1;
+    padding: 16px;
+    border-radius: 20px;
+    background-color: rgba(0, 0, 0, 0.35);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.caixaesq h2 {
+    margin: 0;
+    text-align: center;
+}
+
+
+.caixaesq img,
+.caixadrt img {
+    flex: 1;
+    height: 0;
+    min-height: 0;
+    width: 100%;
+    object-fit: contain;
+}
+
+#jogo-container {
+    position: relative;
+    align-self: center;
+    width: 66%;
+    max-width: calc((100vh - 40px) * 1.75);
+    aspect-ratio: 1210 / 691;
+    border-radius: 20px;
+    background-color: bisque;
+    background-image: url(../img/fundo_pista_retro.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+
+/* Área onde o jogador se pode mexer. */
+#jogo {
+    position: absolute;
+    left: 9%;
+    top: 11%;
+    width: 88%;
+    height: 82%;
+    background-color: transparent;
+    border-radius: 9999px;
+}
+
+.botao {
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background-color: #e8743b;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.botao:hover {
+    background-color: #d0612a;
+}

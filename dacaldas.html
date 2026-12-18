@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo DaCaldas</title>
+    <link rel="stylesheet" href="css/app.css">
+    <link rel="icon" href="img/favicon.ico">
+    <script src="js/app.js" defer></script>
+    <!-- <script src="js/debug.js" defer></script> -->
+</head>
+
+<body>
+    <audio id="music" src="..\audio\music_dacaldas.mp3" autoplay loop></audio>
+
+    <div class="caixas">
+        <div class="caixaesq">
+            <h2>Players</h2>
+            <img src="img/players/players_2.png" alt="Jogadores: Diana, João, Jucivânia, Elaine e Ariana">
+        </div>
+        <div id="jogo-container">
+            <canvas id="jogo" width="900" height="540"></canvas>
+        </div>
+        <div class="caixadrt">
+            <button id="pause" class="botao">Pause</button>
+            <button class="botao" onclick="location.href='index.html'">Menu</button>
+            <img src="img/help.png" alt="Ajuda: usa WASD ou as setas para correr">
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener("keydown", () => document.getElementById("musica").play(), {
+            once: true
+        });
+    </script>
+</body>
+
+</html>
